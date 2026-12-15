@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>THUNDER: AI mine safety</title>
+<meta name="claude:search" content="Landing page for THUNDER, a student startup building AI camera safety monitoring for mines. Shows a detection frame that flags workers without helmets, lists features and how it works, and has a contact section. Similar to an industrial safety startup one-pager.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<header><div class="logo">THUNDER</div><nav><a href="#problem">Problem</a><a href="#how">How it works</a><a href="#contact">Contact</a></nav></header>
+
+<main>
+<h1>AI that sees danger before it strikes.</h1>
+<p class="lead">THUNDER turns the cameras a mine already has into a safety officer that never looks away. It spots missing safety gear and unsafe zones, then warns supervisors in seconds.</p>
+<a class="btn" href="#contact">Get in touch</a>
+
+<figure class="frame">
+<svg viewBox="0 0 800 380" role="img" aria-label="Camera view of a mine site. One worker wearing a helmet is marked OK. A second worker without a helmet is marked danger.">
+<rect width="800" height="380" fill="var(--scene)"/>
+<polygon points="0,250 220,150 420,210 800,120 800,380 0,380" fill="var(--scene2)"/>
+<rect x="0" y="300" width="800" height="80" fill="var(--scene2)" opacity=".6"/>
+<!-- worker 1: helmet -->
+<circle cx="240" cy="190" r="22" fill="var(--ink)"/>
+<path d="M216 188a24 24 0 0 1 48 0z" fill="#F2B705"/>
+<rect x="218" y="214" width="44" height="86" rx="8" fill="var(--ink)"/>
+<rect x="218" y="236" width="44" height="12" fill="#F2B705"/>
+<rect x="198" y="160" width="84" height="150" fill="none" stroke="var(--ok)" stroke-width="3"/>
+<rect x="198" y="136" width="108" height="24" fill="var(--ok)"/>
+<text x="206" y="154" font-family="IBM Plex Sans,Arial,sans-serif" font-size="14" fill="#fff">Helmet OK</text>
+<!-- worker 2: no helmet, near hazard -->
+<circle cx="560" cy="200" r="22" fill="var(--ink)"/>
+<rect x="538" y="224" width="44" height="86" rx="8" fill="var(--ink)"/>
+<g class="danger"><rect x="516" y="170" width="88" height="150" fill="none" stroke="var(--warn)" stroke-width="4"/>
+<rect x="516" y="144" width="168" height="26" fill="var(--warn)"/>
+<text x="524" y="163" font-family="IBM Plex Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#fff">No helmet: alert sent</text></g>
+<!-- danger zone line -->
+<line x1="440" y1="130" x2="440" y2="330" stroke="var(--warn)" stroke-width="2" stroke-dasharray="10 8"/>
+<text x="448" y="352" font-family="IBM Plex Sans,Arial,sans-serif" font-size="13" fill="var(--muted)">Restricted zone</text>
+</svg>
+<figcaption>Illustration of what THUNDER sees on a standard site camera.</figcaption>
+</figure>
+
+<section id="problem">
+<h2>Mines can't watch every corner. Cameras can.</h2>
+<p>Mining is one of the most dangerous jobs there is. Supervisors can only be in one place at a time, so unsafe moments often go unnoticed until someone is hurt.</p>
+<p>Most sites already have cameras, but nobody can watch every feed all day. THUNDER does that job.</p>
+</section>
+
+<section>
+<h2>What THUNDER watches for</h2>
+<div class="cols">
+<div><h3>Safety gear</h3><p>Helmets, vests and boots, checked on every person in view.</p></div>
+<div><h3>Restricted zones</h3><p>Alerts when someone crosses a line drawn on the map, such as a cliff edge or blast area.</p></div>
+<div><h3>Heavy equipment</h3><p>Warns when a person gets too close to a moving truck or excavator.</p></div>
+<div><h3>Daily reports</h3><p>A simple summary of incidents and hotspots to plan safety briefings.</p></div>
+</div>
+</section>
+
+<section id="how">
+<h2>How it works</h2>
+<ol class="flow">
+<li><b>Connect.</b> Plug THUNDER into the CCTV or webcams already on site.</li>
+<li><b>Detect.</b> The AI model finds people, gear and vehicles in each frame, in real time.</li>
+<li><b>Warn.</b> A siren or phone alert reaches the supervisor within seconds, with a photo of what happened.</li>
+<li><b>Improve.</b> Reports show where and when risks repeat, so teams fix the cause.</li>
+</ol>
+</section>
+
+<section>
+<h2>Built for Physical AI</h2>
+<div class="note"><p>THUNDER's AI works in the physical world: it reads live camera video and triggers real alarms on site. THUNDER is built by a student founder, who is developing and testing the detection model first on public video and datasets, with edge devices such as Jetson or Raspberry Pi planned for on-site use.</p></div>
+</section>
+
+<section id="contact">
+<h2>Get in touch</h2>
+<p>Working in mining, safety or industrial AI? I would like to hear what a pilot should look like on your site.</p>
+<p>Email: <a href="mailto:willibrorduslamere@gmail.com">willibrorduslamere@gmail.com</a></p>
+</section>
+</main>
+
+<footer>THUNDER · Founded by a student · Microsoft Imagine Cup 2027 entrant</footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
